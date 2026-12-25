@@ -23,7 +23,7 @@ Choose 4 to exit this example. For other modules check the package and the class
 - [Employee Collections](Employee_Collections/src/)
 - [Employee Management](Employee_Management/src/)
 - [Food Management](Food_Management/src/)
-- [GUIThreads](GUIThreads/src/)
+- [GUIThreads](GUIThreads/GUIThreads/src/)
 - [Generate Boiler](Generate_Boiler/src/)
 - [Lambda Operation](Lambda_Operation/src/)
 - [Library Management](Library_Management/src/)
