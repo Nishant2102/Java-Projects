@@ -1,10 +1,10 @@
-# Java programming exercises
+# Java practice
 
-Independent examples of collections, object-oriented design, threading, serialization and exception handling. Start with the calculator to try overloaded operations.
+I keep each exercise in its own folder. Several of them use the class name `Program`, so compile one folder at a time.
 
-## Run one exercise
+## Calculator
 
-Use JDK 21. Compile each example separately because several directories contain a class named Program.
+I used method overloading here to handle integers, floats and doubles. With JDK 21 installed, run the following commands.
 
 ```bash
 git clone https://github.com/Nishant2102/Java-Projects.git
@@ -14,7 +14,7 @@ javac -d bin src/*.java
 java -cp bin Program
 ```
 
-Choose 4 to exit this example. For other modules check the package and the class containing main under src/.
+Choose a number type and enter two values, or press `4` to quit. For the other examples, look for the class with a `main` method and include its package name when running it.
 
 ## Exercises
 
